@@ -1,8 +1,6 @@
 # TinyKV
 
-TinyKV is a small single-process key-value store written in modern C++.
-
-The project is intentionally scoped as a systems-oriented foundation project: it focuses on clean data ownership, command parsing, TTL semantics, text-based persistence, and deterministic testing. It is not a production database, distributed system, or performance benchmark.
+TinyKV, short for Tiny Key-Value store, is a small C++ in-memory database that stores string key-value pairs, supports TTL-based expiration, and can save and reload its state from disk. It is designed as a compact systems project that focuses on command parsing, storage behavior, persistence, and testable design rather than production-scale database features.
 
 ## What It Currently Implements
 
@@ -215,22 +213,6 @@ Current limitations are intentional:
 - no parser or app-dispatch test suite yet; automated tests are currently storage-focused
 - no transactions, batching, or replication
 - no memory management policies beyond standard container behavior
-
-## Why I Built This
-
-I built TinyKV as a focused systems project to practice core C++ engineering skills in a setting that is small enough to reason about end to end.
-
-It demonstrates:
-
-- value ownership and move semantics
-- interface and responsibility boundaries
-- REPL command parsing and dispatch
-- TTL and state lifecycle handling
-- file I/O and explicit persistence parsing
-- deterministic testing of time-dependent behavior
-- CMake-based build and test workflow
-
-For systems and performance-oriented software roles, the goal of this project is not to claim scale or production readiness. The goal is to show careful implementation, clean semantics, and a habit of making behavior explicit and testable.
 
 ## Future Improvements
 
