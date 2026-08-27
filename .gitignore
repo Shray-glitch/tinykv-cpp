@@ -31,3 +31,6 @@ cmake_install.cmake
 # Testing
 *.gcda
 *.gcno
+
+# Runtime / persistence files
+*.db
